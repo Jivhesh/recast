@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.24.6](https://github.com/benjamn/recast/compare/v0.24.5...v0.24.6) (2026-12-23)
+
+
+### Bug Fixes
+
+* **printer:** don't parenthesize await where a unary expression is allowed ([#1503](https://github.com/benjamn/recast/issues/1503)) ([ec393f1](https://github.com/benjamn/recast/commit/ec393f1fe9c57f7294d83e6e6689d541aeb1ba98))
+* **printer:** keep import attributes stored in `attributes` ([#1505](https://github.com/benjamn/recast/issues/1505)) ([bc07d52](https://github.com/benjamn/recast/commit/bc07d5204882a05ef1b5b7bf69be7745a40409dd))
+* **printer:** keep the as clause of mapped types ([#1504](https://github.com/benjamn/recast/issues/1504)) ([3375d4e](https://github.com/benjamn/recast/commit/3375d4e019b4c8111ff7672ef7bf507d7e3d9f53))
+
 ## [0.24.5](https://github.com/benjamn/recast/compare/v0.24.4...v0.24.5) (2026-12-23)
 
 
